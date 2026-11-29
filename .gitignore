@@ -51,3 +51,10 @@ cursos/curso-unico/.tmp/
 
 # Wrangler local state
 .wrangler/
+
+# Working files that stay on this machine
+CLAUDE.md
+.claude/
+video/ch1/CLAUDE.md
+video/ch1/AGENTS.md
+video/ch3/retired/
