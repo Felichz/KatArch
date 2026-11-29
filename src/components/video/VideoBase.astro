@@ -17,7 +17,7 @@ interface Props {
   bilingue?: boolean;
   titleEn?: string;
 }
-const { title, description, path, image = '/video/leccion1.webp', bilingue = false, titleEn } = Astro.props;
+const { title, description, path, image = '/og.png', bilingue = false, titleEn } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 ---
 <!doctype html>

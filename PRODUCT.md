@@ -12,7 +12,7 @@ Astro 7 static site with React 19 islands (Motion, Lucide), plain CSS with light
 
 ## Users
 
-- **Primary:** Felix — senior developer, Spanish-speaking (Rioplatense), no prior software-architecture experience, ADHD. Reads long-form on a desktop browser, dark mode by default, scans with h3 rhythm before committing to a paragraph.
+- **Primary:** a senior developer, Spanish-speaking, new to software architecture as a discipline. Reads long-form on a desktop browser, dark mode by default, scans with h3 rhythm before committing to a paragraph.
 - **Secondary:** any developer learning software architecture who has not read "Fundamentals of Software Architecture"; judges/kata participants arriving from the TheKataLog repos.
 
 ## Product Purpose
