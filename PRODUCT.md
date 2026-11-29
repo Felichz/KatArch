@@ -12,7 +12,7 @@ Astro 7 static site with React 19 islands (Motion, Lucide), plain CSS with light
 
 ## Users
 
-- **Primary:** a senior developer, Spanish-speaking, new to software architecture as a discipline. Reads long-form on a desktop browser, dark mode by default, scans with h3 rhythm before committing to a paragraph.
+- **Primary:** a senior developer, Spanish-speaking, new to software architecture as a discipline. Reads long-form on a desktop browser, dark mode by default, scans with h3 rhythm before committing to a paragraph. The course is built to hold the attention of a reader with ADHD: one idea at a time, the case before its name, short scenes timed to the voice.
 - **Secondary:** any developer learning software architecture who has not read "Fundamentals of Software Architecture"; judges/kata participants arriving from the TheKataLog repos.
 
 ## Product Purpose
